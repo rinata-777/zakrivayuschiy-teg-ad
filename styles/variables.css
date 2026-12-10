@@ -1,1 +1,25 @@
-/* В этом файле будут храниться все значения переменных в исходном состоянии, а так же их изменения в зависимости от ширины устройства */
+:root {
+  --font-body: 'Inter', sans-serif;
+  --font-display: 'PressStart2P', fantasy;
+
+  --weight-normal: 400;
+  --weight-bold: 700;
+
+  --color-surface: #ffffff;
+  --color-primary: #000000;
+  --color-on-primary: #ffffff;
+  --color-outline: #ffffff;
+  --color-heart-line: #000000;
+  --color-heart-fill: #ff0000;
+  --color-overlay: rgb(0 0 0 / 0.75);
+
+  --bg-image:
+    repeating-linear-gradient(to right, #d3d3d3 0 2px, transparent 2px 4px),
+    repeating-linear-gradient(to bottom, #d3d3d3 0 2px, transparent 2px 4px),
+    linear-gradient(to bottom, #e7e7e7 0.01%, #1a1a1a);
+
+  --layout-width: clamp(23.4375rem, 16.2852rem + 30.5164vw, 43.75rem);
+  --header-gap: clamp(7.5rem, 7.3239rem + 0.7512vw, 8rem);
+  --mark-size: clamp(3.0625rem, 2.7104rem + 1.5023vw, 4.0625rem);
+  --caption-size: clamp(0.875rem, 0.6769rem + 0.8451vw, 1.4375rem);
+}
